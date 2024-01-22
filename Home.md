@@ -19,9 +19,9 @@ Sam needs to start own plants shop in his village where neighbours can easily ac
 Maya needs to collect the information about various plants for her research so that she can find innovative solutions for disease management.
 ## Call to actions
 * Start your journey now – Shop, Learn, and Thrive!
-* Explore our diverse selection of high-quality
+* Explore our diverse selection of high-quality.
 * Join our community and be part of the green revolution. Follow us on Facebook.
-* Signup now and Get 50% discount 
+* Signup now and Get 50% discount.
 * Purchase Gift Certificates for friends and family.
 ## Content outline
 ### Universal content
