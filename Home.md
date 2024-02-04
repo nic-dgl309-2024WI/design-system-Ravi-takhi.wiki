@@ -14,9 +14,9 @@ Sam is a 30-year-old who loves plants and wants to start a little plant shop in 
 ## Maya
 Maya is a 22-year-old student in college who really likes studying plant diseases. She's learning about how plants and germs interact, and she wants to find smart ways to help manage these diseases. Maya's goal is to help plants stay strong and happy! She's working hard to find ways to keep them healthy and thriving.
 ## Need statement
-Dr. patel needs a variety of plants to make the home remedies solutions to promote the plant-based medicines.<br>
-Sam needs to start own plants shop in his village where neighbours can easily access a variety of plants to beautify their homes and gardens.<br>
-Maya needs to collect the information about various plants for her research so that she can find innovative solutions for disease management.
+Dr. patel needs a way to acquire a variety of palnts so the he can make the home remedies solutions to promote the plant-based medicines.<br>
+Sam needs a way to establish his own plant shop in the village so that neighbours can easily access a variety of plants to beautify their homes and gardens.<br>
+Maya needs a way to gather information about various plants for her research so that she can find innovative solutions for disease management.
 ## Call to actions
 * Start your journey now – Shop, Learn, and Thrive!
 * Explore our diverse selection of high-quality.
