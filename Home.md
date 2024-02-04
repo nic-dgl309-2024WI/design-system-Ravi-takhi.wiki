@@ -27,7 +27,7 @@ Maya needs a way to gather information about various plants for her research so 
 ### Universal content
 1. Header
 * Logo
-* Navigation Bar (Home, Product List, About Us, Contact Us, Gift and Certificates, FAQ’s, Photo Gallery)
+* Navigation Bar (Home, Plants, Design portfolio, Resources, About us, Contact Us)
 * Search bar
 2. Footer
 * Logo
@@ -39,40 +39,47 @@ Maya needs a way to gather information about various plants for her research so 
 * Signup button
 * Services
 ### Homepage
-* Hero section
-* Testimonial
-* Services
-* Promotion
-* Gift certificate
-* Call to action
-* Filters
-* Customer reviews
-### Product List
-* Product grid section
-* Call to action
+* Explore our plants
+* Product list
+* Testimonials
+* Awards & Recognitions
+* Our services
+* Promotions
+### Plants
+* Plant grid section
+* New plants cards
+* Upcoming seasonal plants cards
+* Annette's Favorites section
+* Plants encyclopedia
+### Design portfolio
+* Previous project section
+* Testimonials from clients
+* Before and after photos section
+### Resources
+* Gift & Certificates
+* Live assistance
+* FAQ's
+* Customer services
+* Career opportunities
+* Event calender
+* Workshops
+* Planting guide
+* Articles
+* Videos
+* Newsletter
 ### About Us
-* Our story
-* Our Team
-* Our partners
-* Call to action
-* Social media links
+* History of company
+* Mission statement
+* Future vision
+* Our team
+* Funding team
+* Customer testimonials
 ### Contact Us
-* Address
+* Contact information
 * Map
 * Contact form
-### Gift and certificates
-* Call to action
-* Gift cards
-* Certificates
-### FAQ's
-* Ask question
-* Live assistance
-* General guidelines
-* Call to action
-### Photo Gallery
-* Hero section
-* Photo grid
-* Call to action
+* Opening/closing hours
+
 
 
 
