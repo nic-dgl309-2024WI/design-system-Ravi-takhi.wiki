@@ -1,0 +1,14 @@
+# Report and project revisions
+## Tasks
+i. Design system template <br>
+ii. Color and accessibility <br>
+iii. Typography and accessibility <br>
+## Feedback
+The feedback provided suggests several improvements to enhance the project. Firstly, adding an identifier on the template page will help users easily recognize which page they're on, aiding navigation. Additionally, including links to "About Me" and "Demo Site" in the mobile view menu ensures accessibility on smaller screens. To improve clarity, multiple class names will be added for colors used for both text and background. Updating the color palette will make it simpler to understand the colors used throughout the project. Writing labels according to accessibility standards will ensure all users can navigate the site effectively. Implementing both uppercase and lowercase versions of A-Z for each typeface enhances consistency and readability. Changing the heading fonts will make it easier to distinguish between headings and body text. Adding namespaces to every class ensures better organization and prevents conflicts in the CSS. Lastly, adding comments for each CSS ruleset aids understanding and future maintenance. These adjustments collectively aim to enhance usability, accessibility, and visual clarity in the project.
+
+## Revision
+An active page indicator has been implemented, aiding users in identifying the current page for improved navigation. In the mobile view, links to "About Me" and "Demo Site" have been integrated into the menu for enhanced accessibility. A clear color palette has been introduced to clarify color choices throughout the project. The font for headings has been updated, enhancing readability and refreshing the project's appearance. Both uppercase and lowercase versions of all letters in the fonts have been added, ensuring consistency in text styling. The change in heading font has noticeably improved the distinction between heading and body fonts. Additionally, comments have been added to the CSS for better comprehension and future maintenance. These modifications collectively enhance the user experience and visual appeal of the project.
+write in simple language.
+
+## Reflection
+During the past week's assignment, I learned some valuable techniques. One of them is the BEM technique, which is super useful for writing code in a standard way. Before, I used to feel confused about how to structure my code properly, but now with BEM, I feel more confident about future projects. I also learned about namespaces, which help prevent conflicts with third-party plugins in our code, making it more reliable. Additionally, creating a typography page and a color page taught me the importance of these small details in a project, both from a technical standpoint and for meeting client expectations. These learnings will definitely help me in my future endeavors.
