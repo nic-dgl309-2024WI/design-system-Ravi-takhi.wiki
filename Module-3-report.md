@@ -1,0 +1,14 @@
+# Report and project revisions
+## Tasks
+i. Spacing <br>
+ii. Container <br>
+iii. Layout <br>
+## Feedback
+I got a couple of feedback points for spacing, container and layout assignment. Firstly, in the about me page, the navigation menu will be fixed to the left side of the page, while the content area will remain centered, ensuring better alignment. Additionally, the About Me page layout will be refined to showcase only the top navigation bar, promoting a cleaner presentation. Consistency in styling across all pages, including the Colors page, will be prioritized to create a unified look and feel throughout the site. On the Typography page, vertical spacing will be introduced to enhance readability, and font-specific classes will be clearly labeled for developer guidance. Furthermore, the Spacing Examples page will be revised to maintain consistent styling and differentiate between full-width and max-width containers. Implementation of CSS namespacing will prevent conflicts, and grammatical errors will be corrected to uphold professional content standards. 
+
+## Revision
+An active page indicator has been implemented, aiding users in identifying the current page for improved navigation. In the mobile view, links to "About Me" and "Demo Site" have been integrated into the menu for enhanced accessibility. A clear color palette has been introduced to clarify color choices throughout the project. The font for headings has been updated, enhancing readability and refreshing the project's appearance. Both uppercase and lowercase versions of all letters in the fonts have been added, ensuring consistency in text styling. The change in heading font has noticeably improved the distinction between heading and body fonts. Additionally, comments have been added to the CSS for better comprehension and future maintenance. These modifications collectively enhance the user experience and visual appeal of the project.
+write in simple language.
+
+## Reflection
+During the past week's assignment, I learned some valuable techniques. One of them is the BEM technique, which is super useful for writing code in a standard way. Before, I used to feel confused about how to structure my code properly, but now with BEM, I feel more confident about future projects. I also learned about namespaces, which help prevent conflicts with third-party plugins in our code, making it more reliable. Additionally, creating a typography page and a color page taught me the importance of these small details in a project, both from a technical standpoint and for meeting client expectations. These learnings will definitely help me in my future endeavors.
