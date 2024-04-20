@@ -17,4 +17,12 @@ Moreover, components should be designed to be flexible and reusable across diffe
 
 Lastly, it's recommended to place the CSS reset at the top of the "styles.css" file to ensure a consistent baseline for styling across browsers. Implementing these suggestions will contribute to a cleaner, more organized, and maintainable codebase.
 
-### 
+### Revisions
+
+I've made several improvements to the website based on the feedback I received. First off, I've assigned namespaces to all the classes used in the code. This helps keep things organized and makes it clearer what each part of the website is responsible for. Additionally, I've adopted a naming convention called BEM (Block Element Modifier) for class names. This makes it easier to understand the relationship between different elements on the page.
+
+Instead of relying on predefined components for designing sections, I've opted to use classes to style them. This approach offers greater flexibility, allowing the design to be easily customized and reused in different parts of the website. Furthermore, I've moved some style settings, such as the CSS reset properties, to the top of the page. This ensures consistency in styling across the entire website.
+
+Another aspect I addressed is the layout of the footer. By adjusting the column width, I've improved the overall appearance and usability of the footer section. Additionally, I've added spacing between paragraphs to enhance readability.
+
+In terms of functionality, I've ensured that the slider in the testimonials section is functioning correctly. This allows users to easily navigate through different testimonials. Finally, I've updated the buttons and links throughout the website to encourage greater interaction and engagement from visitors.
