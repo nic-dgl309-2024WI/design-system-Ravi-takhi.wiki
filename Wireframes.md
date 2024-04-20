@@ -1,2 +1,2 @@
 # Outback Nursery homepage wireframes
-[Ravinder.pdf](https://github.com/nic-dgl309-2024WI/design-system-Ravi-takhi/files/15047012/Ravinder.pdf)
+[View Wireframes](https://drive.google.com/file/d/19oW6-JKi4cqYSpO6DuvymjB7BZOZ1kLJ/view?usp=drive_link)
