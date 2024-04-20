@@ -37,4 +37,5 @@ Overall, this project helped me become better at web development. I learned new 
 
 ### Bonus Revisions
 In addition to addressing the feedback I received, I focused on improving the layout of the container and spacing pages. These two pages stood out from the rest of the design system, so I worked on them to ensure they matched the style of the other pages. By making these adjustments, I aimed to create a more cohesive and consistent experience across the entire website.
+
 Apart from that, I updated the content strategy page on the wiki to match the final content on the website. Originally, I included elements like a search bar and promotions that were not used in the final homepage. I removed these unnecessary pieces of information to streamline the content and ensure it accurately reflected the website's final design and features.
