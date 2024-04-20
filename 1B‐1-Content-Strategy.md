@@ -18,20 +18,19 @@ Dr. patel needs a way to acquire a variety of palnts so that he can make the hom
 Sam needs a way to establish his own plant shop in the village so that neighbours can easily access a variety of plants to beautify their homes and gardens.<br>
 Maya needs a way to gather information about various plants for her research so that she can find innovative solutions for disease management.
 ## Call to actions
-* Start your journey now – Shop, Learn, and Thrive!
 * Explore our diverse selection of high-quality.
-* Join our community and be part of the green revolution. Follow us on Facebook.
-* Signup now and Get 50% discount.
-* Purchase Gift Certificates for friends and family.
+* Browse Our Botanical Treasures.
+* Discover Our Newest Additions.
+* Plantsies are a thoughtful and unique gift
+* Join Our Green Community for Insider Tips and Special Offers
+* Discover our roots
 ## Content outline
 ### Universal content
 1. Header
 * Logo
-* Navigation Bar (Home, Plants, Design portfolio, Resources, About us, Contact Us)
-* Search bar
+* Navigation Bar (Plants, Services, Resources, About us, Contact Us)
 2. Footer
 * Logo
-* Address (Location)
 * Contact Information (Email, Phone number)
 * Social media links (Facebook, Instagram)
 * Copyright information
@@ -39,12 +38,14 @@ Maya needs a way to gather information about various plants for her research so 
 * Signup button
 * Services
 ### Homepage
-* Explore our plants
+* Hero section
+* Fresh arivals
 * Product list
 * Testimonials
-* Awards & Recognitions
-* Our services
-* Promotions
+* Gift and Certificates
+* Contact us
+* Map
+* Gardning tips
 ### Plants
 * Plant grid section
 * New plants cards
