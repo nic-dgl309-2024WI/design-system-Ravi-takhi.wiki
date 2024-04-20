@@ -26,3 +26,14 @@ Instead of relying on predefined components for designing sections, I've opted t
 Another aspect I addressed is the layout of the footer. By adjusting the column width, I've improved the overall appearance and usability of the footer section. Additionally, I've added spacing between paragraphs to enhance readability.
 
 In terms of functionality, I've ensured that the slider in the testimonials section is functioning correctly. This allows users to easily navigate through different testimonials. Finally, I've updated the buttons and links throughout the website to encourage greater interaction and engagement from visitors.
+
+### Reflection
+
+This project taught me a lot. I spent time learning how to make a slider using JavaScript. It was tricky, so I watched YouTube videos and did a lot of research. I also learned how to create an accordion, which was another interesting challenge.
+
+As I worked on the project, I realized how important different parts of a website are for users. Things like menus, sliders, and accordions make a big difference in how easy and enjoyable a website is to use.
+
+Overall, this project helped me become better at web development. I learned new skills and got a better understanding of how to make websites that people love to use.
+
+### Bonus Revisions
+In addition to addressing the feedback I received, I focused on improving the layout of the container and spacing pages. These two pages stood out from the rest of the design system, so I worked on them to ensure they matched the style of the other pages. By making these adjustments, I aimed to create a more cohesive and consistent experience across the entire website.
